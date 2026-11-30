@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.automaton.AutomatonTest" time="0.14" tests="65" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/home/maglada/Downloads/prac5/target/test-classes:/home/maglada/Downloads/prac5/target/classes:/home/maglada/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.2/junit-jupiter-5.10.2.jar:/home/maglada/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.2/junit-jupiter-api-5.10.2.jar:/home/maglada/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/maglada/.m2/repository/org/junit/platform/junit-platform-commons/1.10.2/junit-platform-commons-1.10.2.jar:/home/maglada/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/maglada/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.2/junit-jupiter-params-5.10.2.jar:/home/maglada/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.2/junit-jupiter-engine-5.10.2.jar:/home/maglada/.m2/repository/org/junit/platform/junit-platform-engine/1.10.2/junit-platform-engine-1.10.2.jar:"/>
+    <property name="java.vm.vendor" value="Red Hat, Inc."/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://www.redhat.com/"/>
+    <property name="os.name" value="Linux"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/usr/lib/jvm/java-25-openjdk/lib"/>
+    <property name="sun.java.command" value="/home/maglada/Downloads/prac5/target/surefire/surefirebooter-20261130214557648_3.jar /home/maglada/Downloads/prac5/target/surefire 2026-11-30T21-45-57_602-jvmRun1 surefire-20261130214557648_1tmp surefire_0-20261130214557648_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/home/maglada/Downloads/prac5/target/test-classes:/home/maglada/Downloads/prac5/target/classes:/home/maglada/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.2/junit-jupiter-5.10.2.jar:/home/maglada/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.2/junit-jupiter-api-5.10.2.jar:/home/maglada/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/maglada/.m2/repository/org/junit/platform/junit-platform-commons/1.10.2/junit-platform-commons-1.10.2.jar:/home/maglada/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/maglada/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.2/junit-jupiter-params-5.10.2.jar:/home/maglada/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.2/junit-jupiter-engine-5.10.2.jar:/home/maglada/.m2/repository/org/junit/platform/junit-platform-engine/1.10.2/junit-platform-engine-1.10.2.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/home/maglada"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-10-20"/>
+    <property name="java.home" value="/usr/lib/jvm/java-25-openjdk"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/home/maglada/Downloads/prac5"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="surefire.real.class.path" value="/home/maglada/Downloads/prac5/target/surefire/surefirebooter-20261130214557648_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="25.0.5+8"/>
+    <property name="user.name" value="maglada"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="7.3.5-100.fc43.x86_64"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="(Red_Hat-25.0.5.0.8-3)"/>
+    <property name="localRepository" value="/home/maglada/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&amp;component=java-25-openjdk&amp;version=43"/>
+    <property name="java.io.tmpdir" value="/tmp"/>
+    <property name="java.version" value="25.0.5"/>
+    <property name="user.dir" value="/home/maglada/Downloads/prac5"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib"/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Red Hat, Inc."/>
+    <property name="java.vm.version" value="25.0.5+8"/>
+    <property name="stdin.encoding" value="UTF-8"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="testDiagramAutomatonMissesTestAfterExtraT(String, String)[1]" classname="com.automaton.AutomatonTest" time="0.026"/>
+  <testcase name="testDiagramAutomatonMissesTestAfterExtraT(String, String)[2]" classname="com.automaton.AutomatonTest" time="0.001"/>
+  <testcase name="testDiagramAutomatonMissesTestAfterExtraT(String, String)[3]" classname="com.automaton.AutomatonTest" time="0.001"/>
+  <testcase name="testDiagramAutomatonMissesTestAfterExtraT(String, String)[4]" classname="com.automaton.AutomatonTest" time="0.001"/>
+  <testcase name="testDiagramAutomatonMissesTestAfterExtraT(String, String)[5]" classname="com.automaton.AutomatonTest" time="0.001"/>
+  <testcase name="testDiagramAutomaton(String, String)[1]" classname="com.automaton.AutomatonTest" time="0.001"/>
+  <testcase name="testDiagramAutomaton(String, String)[2]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testDiagramAutomaton(String, String)[3]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testDiagramAutomaton(String, String)[4]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testDiagramAutomaton(String, String)[5]" classname="com.automaton.AutomatonTest" time="0.001"/>
+  <testcase name="testDiagramAutomaton(String, String)[6]" classname="com.automaton.AutomatonTest" time="0.001"/>
+  <testcase name="testDiagramAutomaton(String, String)[7]" classname="com.automaton.AutomatonTest" time="0.001"/>
+  <testcase name="testDiagramAutomaton(String, String)[8]" classname="com.automaton.AutomatonTest" time="0.001"/>
+  <testcase name="testDiagramAutomaton(String, String)[9]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testDiagramAutomaton(String, String)[10]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testDiagramAutomaton(String, String)[11]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testDiagramAutomaton(String, String)[12]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testDiagramAutomaton(String, String)[13]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testDiagramAutomaton(String, String)[14]" classname="com.automaton.AutomatonTest" time="0.001"/>
+  <testcase name="testDiagramAutomaton(String, String)[15]" classname="com.automaton.AutomatonTest" time="0.001"/>
+  <testcase name="testDiagramAutomaton(String, String)[16]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testDiagramAutomaton(String, String)[17]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testDiagramAutomaton(String, String)[18]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testDiagramAutomaton(String, String)[19]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testDiagramAutomaton(String, String)[20]" classname="com.automaton.AutomatonTest" time="0.001"/>
+  <testcase name="testDiagramAutomaton(String, String)[21]" classname="com.automaton.AutomatonTest" time="0.001"/>
+  <testcase name="testDiagramAutomaton(String, String)[22]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testDiagramAutomaton(String, String)[23]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testDiagramAutomaton(String, String)[24]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testFixedAutomaton(String, String)[1]" classname="com.automaton.AutomatonTest" time="0.001"/>
+  <testcase name="testFixedAutomaton(String, String)[2]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testFixedAutomaton(String, String)[3]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testFixedAutomaton(String, String)[4]" classname="com.automaton.AutomatonTest" time="0.001"/>
+  <testcase name="testFixedAutomaton(String, String)[5]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testFixedAutomaton(String, String)[6]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testFixedAutomaton(String, String)[7]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testFixedAutomaton(String, String)[8]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testFixedAutomaton(String, String)[9]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testFixedAutomaton(String, String)[10]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testFixedAutomaton(String, String)[11]" classname="com.automaton.AutomatonTest" time="0.001"/>
+  <testcase name="testFixedAutomaton(String, String)[12]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testFixedAutomaton(String, String)[13]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testFixedAutomaton(String, String)[14]" classname="com.automaton.AutomatonTest" time="0.001"/>
+  <testcase name="testFixedAutomaton(String, String)[15]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testFixedAutomaton(String, String)[16]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testFixedAutomaton(String, String)[17]" classname="com.automaton.AutomatonTest" time="0.001"/>
+  <testcase name="testFixedAutomaton(String, String)[18]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testFixedAutomaton(String, String)[19]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testFixedAutomaton(String, String)[20]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testFixedAutomaton(String, String)[21]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testFixedAutomaton(String, String)[22]" classname="com.automaton.AutomatonTest" time="0.001"/>
+  <testcase name="testFixedAutomaton(String, String)[23]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testFixedAutomaton(String, String)[24]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testNullInputThrowsException" classname="com.automaton.AutomatonTest" time="0.003"/>
+  <testcase name="testFixedAutomatonFindsTestAfterExtraT(String)[1]" classname="com.automaton.AutomatonTest" time="0.002"/>
+  <testcase name="testFixedAutomatonFindsTestAfterExtraT(String)[2]" classname="com.automaton.AutomatonTest" time="0.001"/>
+  <testcase name="testFixedAutomatonFindsTestAfterExtraT(String)[3]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testFixedAutomatonFindsTestAfterExtraT(String)[4]" classname="com.automaton.AutomatonTest" time="0.001"/>
+  <testcase name="testFixedAutomatonFindsTestAfterExtraT(String)[5]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testFixedAutomatonFindsTestAfterExtraT(String)[6]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testFixedAutomatonIntermediateStates(String, String)[1]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testFixedAutomatonIntermediateStates(String, String)[2]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testFixedAutomatonIntermediateStates(String, String)[3]" classname="com.automaton.AutomatonTest" time="0.001"/>
+  <testcase name="testFixedAutomatonIntermediateStates(String, String)[4]" classname="com.automaton.AutomatonTest" time="0.0"/>
+  <testcase name="testFixedAutomatonIntermediateStates(String, String)[5]" classname="com.automaton.AutomatonTest" time="0.0"/>
+</testsuite>
